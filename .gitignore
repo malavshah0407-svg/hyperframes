@@ -130,6 +130,16 @@ packages/studio/data/
 !.claude/skills/seam-craft
 !.claude/skills/captions-overlay
 !.claude/skills/oversized-cursor
+# Third-party animation skills (GreenSock gsap-skills, LottieFiles motion-design-skill)
+!.claude/skills/gsap-core
+!.claude/skills/gsap-frameworks
+!.claude/skills/gsap-performance
+!.claude/skills/gsap-plugins
+!.claude/skills/gsap-react
+!.claude/skills/gsap-scrolltrigger
+!.claude/skills/gsap-timeline
+!.claude/skills/gsap-utils
+!.claude/skills/motion-design
 
 .agents/*
 !.agents/plugins
